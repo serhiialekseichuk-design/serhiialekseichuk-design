@@ -25,6 +25,10 @@ A practical sales dashboard built with Python and Streamlit.
 - Interactive charts
 - Raw data view
 
+🌐 [Live Demo](https://sales-dashboard-mkjcfuw4jdmbbssftbvfzw.streamlit.app/)
+
+💻 [View Project on GitHub](https://github.com/serhiialekseichuk-design/sales-dashboard)
+
 ## 💼 Available for freelance projects
 
 I focus on solutions that save time, reduce manual work and turn raw data into useful business results.
