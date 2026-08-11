@@ -32,6 +32,10 @@ I focus on solutions that save time, reduce manual work and turn raw data into u
 📍 Switzerland  
 🌍 Available for remote work worldwide
 
-## 📫 Contact
+## 📬 Contact
 
-Telegram: @serhii_data
+Telegram: [@serhii_data](https://t.me/serhii_data)
+
+LinkedIn: [Serhii Alekseichuk](https://www.linkedin.com/in/serhii-alekseichuk-037641407)
+
+Fiverr: [My Fiverr Profile](https://www.fiverr.com/s/7Y4bDpy)
