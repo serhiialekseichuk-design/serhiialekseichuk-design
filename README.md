@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Serhii 👋
 
-<!--
-**serhiialekseichuk-design/serhiialekseichuk-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analytics | Python | Excel | SQL | Automation
 
-Here are some ideas to get you started:
+I'm based in Switzerland 🇨🇭 and I build practical data and automation solutions for businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 What I work with
+
+- 🐍 Python Automation
+- 📊 Data Analysis & Pandas
+- 🧹 Excel & Data Cleaning
+- 🗄️ SQL
+- 📈 Interactive Dashboards
+- ⚙️ Workflow Automation
+- 🌐 Web Apps
+
+## 🚀 Featured Project
+
+### Interactive Sales Analytics Dashboard
+A practical sales dashboard built with Python and Streamlit.
+
+- Sales performance analysis
+- Revenue KPIs
+- Product filtering
+- Interactive charts
+- Raw data view
+
+## 💼 Available for freelance projects
+
+I focus on solutions that save time, reduce manual work and turn raw data into useful business results.
+
+📍 Switzerland  
+🌍 Available for remote work worldwide
+
+## 📫 Contact
+
+Telegram: @serhii_data
